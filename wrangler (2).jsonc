@@ -1,0 +1,12 @@
+{
+  "name": "hr-quiz-academy",
+  "main": "worker.js",
+  "compatibility_date": "2026-01-01",
+  "workers_dev": true,
+  "keep_vars": true,
+  "observability": { "enabled": true },
+  "durable_objects": {
+    "bindings": [{ "name": "BOT", "class_name": "QuizBotDO" }]
+  },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["QuizBotDO"] }]
+}
